@@ -1,0 +1,7 @@
+{
+  "name": "Juliette's Voice Agent",
+  "description": "A professional multilingual voice assistant for Juliette Vandekerckhove, a fashion business professional.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
